@@ -17,6 +17,10 @@ To disable auto-start, delete `~/.config/autostart/pc-remote.desktop`.
 
 Open the printed address on your phone and enter the token.
 
+## Use from any network
+`bash install.sh` sets up Tailscale. Install the Tailscale app on your phone, sign in
+with the same account and open the address the installer prints.
+
 ## Requirements
 X11 session. On Wayland, mouse, keyboard and screenshot do not work reliably.
 
